@@ -1,0 +1,2 @@
+# AI--Driven-Drug-Discovery-and-Antibiotic-Resistance-for-Mycobacterium-Tuberculosis
+AI-driven system for drug discovery and antibiotic resistance prediction in Mycobacterium tuberculosis. Uses Graph Neural Networks for drug-target affinity and XGBoost for resistance detection from genomic mutations. Features synthetic datasets, end-to-end ML pipeline, and a Flask web app for real-time predictions.
